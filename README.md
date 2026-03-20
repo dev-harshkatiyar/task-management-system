@@ -1,4 +1,4 @@
-#Track A:- Task Management System
+# Task Management System
 
 A full-stack Task Management System built using:
 
