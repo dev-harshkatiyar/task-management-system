@@ -24,3 +24,12 @@ npm run dev
 cd frontend
 npm install
 npm run dev
+
+## Access
+
+Frontend: http://localhost:3000  
+Backend: http://localhost:5000
+
+
+
+
